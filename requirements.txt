@@ -1,0 +1,15 @@
+torch>=2.0.0
+torchvision>=0.15.0
+numpy
+opencv-python
+matplotlib
+scipy
+tqdm
+pyyaml
+pandas
+scikit-learn
+requests
+huggingface-hub
+einops
+segment-anything
+ultralytics>=8.0.0

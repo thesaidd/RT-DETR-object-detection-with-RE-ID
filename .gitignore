@@ -1,0 +1,32 @@
+# Python cache ve geçici dosyalar
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+
+# Sanal ortam klasörleri
+venv/
+Lib/
+Include/
+Scripts/
+RT-DETR_Object_detection/venv/
+
+# IDE ve sistem dosyaları
+.vscode/
+*.swp
+.DS_Store
+
+# Model çıktıları ve veri dosyaları
+*.pkl
+*.pt
+*.onnx
+*.jpg
+*.png
+*.mp4
+*.avi
+
+# Re-ID galeri ve inference çıktıları
+reid_gallery/
+inference_output/
